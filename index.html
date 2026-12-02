@@ -1,49 +1,101 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PRINCE M.N.R MUSIC APP</title>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       background: #000000;
       color: #D4AF37;
       font-family: Arial, sans-serif;
       text-align: center;
-      padding: 30px 15px;
+      margin: 0;
+      padding: 20px 15px;
     }
+
+    header {
+      background: #1A1A1A;
+      border-bottom: 2px solid #D4AF37;
+      padding: 25px 10px;
+      border-radius: 12px;
+    }
+
     h1 {
-    font-size: 28px;
-    color: #D4AF37;
-    font-weight: bold;
-}
+      font-size: 25px;
+      color: #D4AF37;
+    }
 
-h2 {
-    color: #D4AF37;
-}
+    .welcome {
+      color: white;
+    }
 
-.box {
-    background: #1A1A1A;
-    padding: 25px;
-    border: 1px solid #D4AF37;
-    border-radius: 15px;
-    margin-top: 25px;
-}
+    .box {
+      background: #171717;
+      padding: 25px 15px;
+      border: 1px solid #D4AF37;
+      border-radius: 15px;
+      margin-top: 25px;
+    }
 
-p {
-    color: white;
-    font-size: 16px;
-}
+    h2 {
+      color: #D4AF37;
+    }
+
+    p {
+      color: white;
+      font-size: 16px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #D4AF37;
+      color: black;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      margin-top: 10px;
+      text-decoration: none;
+    }
+
+    footer {
+      margin-top: 35px;
+      color: #D4AF37;
+      font-size: 13px;
+    }
   </style>
 </head>
+
 <body>
-  <h1>PRINCE M.N.R MUSIC APP</h1>
-  <p>Welcome to the official music platform.</p>
+
+  <header>
+    <h1>PRINCE M.N.R</h1>
+    <p class="welcome">OFFICIAL MUSIC PLATFORM</p>
+  </header>
 
   <div class="box">
-    <h2>My Music</h2>
-    <p>Welcome! New songs will be available here.</p>
+    <h2>MY MUSIC</h2>
+    <p>Welcome to my official music platform.</p>
+    <p>New songs will be available here.</p>
     <p>Artist: PRINCE M.N.R</p>
+    <a href="#music" class="button">EXPLORE MUSIC</a>
   </div>
+
+  <div class="box" id="music">
+    <h2>NEW MUSIC</h2>
+    <p>Stay tuned for new songs!</p>
+  </div>
+
+  <footer>
+    © 2026 PRINCE M.N.R. All Rights Reserved.
+  </footer>
+
 </body>
 </html>
+
